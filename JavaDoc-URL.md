@@ -1,1 +1,1 @@
-file:///Users/tedlaboke/IdeaProjects/AddressBookApplication/docs/index.html
+https://tedla610.github.io/AddressBookApplication/
